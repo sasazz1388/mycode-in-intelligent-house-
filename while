@@ -7,7 +7,7 @@ def guess(guess_one, guess_two) :
         print(guess_computer)
         break
 
-    while tries<6 :
+    while  :
         guy = str(input("enter your answer "))
         tries+=1
         if guy=="lower":
